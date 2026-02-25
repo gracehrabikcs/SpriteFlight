@@ -6,6 +6,7 @@ public class Obstacle : MonoBehaviour
     public float maxSize = 1.5f;
     public float minSpeed = 50f;
     public float maxSpeed = 150f;
+    
     Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

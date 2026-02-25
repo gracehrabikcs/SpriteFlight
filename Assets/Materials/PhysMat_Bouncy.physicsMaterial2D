@@ -9,6 +9,6 @@ PhysicsMaterial2D:
   m_Name: PhysMat_Bouncy
   serializedVersion: 2
   friction: 0.4
-  bounciness: 1.05
+  bounciness: 1.1
   m_FrictionCombine: 1
   m_BounceCombine: 4
